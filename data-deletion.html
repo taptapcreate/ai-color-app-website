@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data Deletion Request - Sketchly: AI Color & Sketch</title>
+  <meta name="description" content="Official Google Play Data Safety & Account Deletion Request page for Sketchly (com.taptap.sketchly). Learn how to delete your data instantly.">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- =========================================================================
+       Navigation Header
+       ========================================================================= -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand">
+        <img src="assets/icon.png" alt="Sketchly Logo" class="brand-icon">
+        <span>Sketchly</span>
+      </a>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="index.html#features" class="nav-link">Features</a></li>
+        <li><a href="privacy-policy.html" class="nav-link">Privacy Policy</a></li>
+        <li><a href="terms.html" class="nav-link">Terms</a></li>
+        <li><a href="data-deletion.html" class="nav-link active">Data Deletion</a></li>
+        <li><a href="family-safety.html" class="nav-link">Kids & Family</a></li>
+        <li><a href="support.html" class="nav-link">Support</a></li>
+      </ul>
+
+      <div class="nav-cta">
+        <a href="index.html#download" class="btn btn-primary">Get the App</a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Navigation">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="policy-page">
+    <div class="container">
+      
+      <!-- Page Header -->
+      <div class="policy-header">
+        <div class="badge" style="margin-bottom: 12px; background: rgba(239, 68, 68, 0.12); color: #FCA5A5; border-color: rgba(239, 68, 68, 0.3);">
+          Google Play Data Safety Requirement
+        </div>
+        <h1>Data Deletion & Privacy Rights</h1>
+        <div class="policy-meta-bar">
+          <span><strong>App:</strong> Sketchly: AI Color & Sketch</span>
+          <span><strong>Identifier:</strong> com.taptap.sketchly</span>
+          <span><strong>Developer:</strong> Tap Tap Projects</span>
+          <span><strong>Fulfillment Time:</strong> Immediate (Local) / Under 48h (Server)</span>
+        </div>
+      </div>
+
+      <!-- Overview Box -->
+      <div class="compliance-box success">
+        <h5>🗑️ Complete User Control Over Your Data</h5>
+        <p>
+          At Sketchly, we respect your right to privacy and data autonomy. Sketchly stores your artworks and sketches directly on your device rather than tied to mandatory cloud user profiles. You can erase all data with a single tap at any time.
+        </p>
+      </div>
+
+      <div class="policy-grid">
+        <!-- Sidebar Navigation -->
+        <aside class="policy-sidebar">
+          <h4>On this page</h4>
+          <ul class="toc-list">
+            <li><a href="#how-to-delete-in-app" class="toc-link">1. How to Delete In-App (Instant)</a></li>
+            <li><a href="#types-of-data" class="toc-link">2. What Data Is Deleted</a></li>
+            <li><a href="#web-request-form" class="toc-link">3. Online Deletion Request Form</a></li>
+            <li><a href="#retention-timelines" class="toc-link">4. Retention & Exceptions</a></li>
+            <li><a href="#support-contact" class="toc-link">5. Need Assistance?</a></li>
+          </ul>
+        </aside>
+
+        <!-- Content Body -->
+        <article class="policy-content">
+
+          <!-- Section 1 -->
+          <section id="how-to-delete-in-app">
+            <h2>1. How to Delete Your Data In-App (Instant)</h2>
+            <p>
+              The fastest and most direct way to permanently delete all your sketches, original photos, colored artwork, and preferences is through the App itself:
+            </p>
+
+            <div style="background: rgba(15, 23, 42, 0.8); border: 1px solid var(--border-light); border-radius: var(--radius-md); padding: 24px; margin: 20px 0;">
+              <h4 style="color: #FFFFFF; margin-bottom: 14px; font-size: 1.1rem;">Step-by-Step Instructions:</h4>
+              <ol style="margin-bottom: 0;">
+                <li>Open the <strong>Sketchly</strong> app on your Android device.</li>
+                <li>Tap the <strong>Settings</strong> icon (⚙️) located on the navigation bar or top header.</li>
+                <li>Scroll down to the <strong>"Advanced"</strong> section.</li>
+                <li>Tap the red button labeled <strong>"Clear All Data"</strong>.</li>
+                <li>Confirm by pressing <strong>"Clear Data"</strong> in the alert dialog.</li>
+              </ol>
+            </div>
+
+            <p>
+              <em>Result:</em> All local sketch JSON indices, cached edge detection bitmaps, custom color palettes, and photo files stored in the app's sandboxed document folder (<code>FileSystem.documentDirectory + 'sketches/'</code>) are irreversibly purged.
+            </p>
+          </section>
+
+          <!-- Section 2 -->
+          <section id="types-of-data">
+            <h2>2. What Data Is Deleted vs. Retained</h2>
+            <div class="policy-table-wrapper">
+              <table class="policy-table">
+                <thead>
+                  <tr>
+                    <th>Data Category</th>
+                    <th>Where Stored</th>
+                    <th>Deletion Action</th>
+                    <th>Retention Period</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Saved Sketches & Line Art</strong></td>
+                    <td>Local Device Storage</td>
+                    <td>Erased immediately on "Clear All Data"</td>
+                    <td>0 days after action</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Captured Source Photos</strong></td>
+                    <td>Local Device Storage</td>
+                    <td>Erased immediately on "Clear All Data"</td>
+                    <td>0 days after action</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Parental Timer & App Preferences</strong></td>
+                    <td>Local Device Storage</td>
+                    <td>Reset to defaults immediately</td>
+                    <td>0 days after action</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Backend CV Processing Cache</strong></td>
+                    <td>Server Volatile RAM</td>
+                    <td>Discarded automatically after processing</td>
+                    <td>Ephemeral (Minutes)</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Google Play In-App Purchase Records</strong></td>
+                    <td>Google Play Services</td>
+                    <td>Managed via Google Play Account</td>
+                    <td>Subject to Google Play Policy</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <!-- Section 3 -->
+          <section id="web-request-form">
+            <h2>3. Online Deletion Request Form</h2>
+            <p>
+              If you wish to submit a formal request to ensure any server logs, crash reports, or customer support correspondence associated with your email address are purged from our systems, please fill out the form below or email us directly at <a href="mailto:taptapcreate43@gmail.com">taptapcreate43@gmail.com</a>.
+            </p>
+
+            <form id="deletionForm" style="background: rgba(15, 23, 42, 0.7); border: 1px solid var(--border-light); border-radius: var(--radius-lg); padding: 28px; margin-top: 20px;">
+              <div class="form-group">
+                <label for="delEmail" class="form-label">Your Email Address *</label>
+                <input type="email" id="delEmail" class="form-control" placeholder="e.g. parent@example.com" required>
+              </div>
+
+              <div class="form-group">
+                <label for="delDeviceId" class="form-label">Device Model / OS (Optional)</label>
+                <input type="text" id="delDeviceId" class="form-control" placeholder="e.g. Samsung Galaxy S23 / Android 14">
+              </div>
+
+              <div class="form-group">
+                <label for="delReason" class="form-label">Reason / Specific Request Details (Optional)</label>
+                <textarea id="delReason" class="form-control" placeholder="Please specify if you want all support emails or crash logs deleted..."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="background: linear-gradient(135deg, #EF4444 0%, #DC2626 100%);">
+                <span>Submit Deletion Request</span>
+              </button>
+            </form>
+
+            <div id="deletionFeedback" class="compliance-box success" style="display: none; margin-top: 20px;">
+              <h5>✓ Request Prepared</h5>
+              <p>Your email client has been opened with the pre-formatted deletion request. Once sent to <strong>taptapcreate43@gmail.com</strong>, our privacy officer will review and confirm deletion within 24 to 48 hours.</p>
+            </div>
+          </section>
+
+          <!-- Section 4 -->
+          <section id="retention-timelines">
+            <h2>4. Retention & Exceptions</h2>
+            <p>
+              Once a deletion request is confirmed:
+            </p>
+            <ul>
+              <li>All associated technical diagnostic logs containing IP or device identifiers are purged within 30 days.</li>
+              <li>We do not retain copies of your user-generated sketches or family photos.</li>
+              <li>Financial records related to in-app purchases processed through Google Play are maintained solely as required by Google LLC for tax, accounting, and anti-fraud statutory compliance.</li>
+            </ul>
+          </section>
+
+          <!-- Section 5 -->
+          <section id="support-contact">
+            <h2>5. Need Assistance?</h2>
+            <p>
+              If you encounter any difficulty with data deletion, you can reach out directly to the Tap Tap Projects data safety coordinator:
+            </p>
+            <div style="background: rgba(15, 23, 42, 0.6); padding: 18px; border-radius: var(--radius-md); border: 1px solid var(--border-light); margin-top: 14px;">
+              <p style="margin-bottom: 6px;"><strong>Email:</strong> <a href="mailto:taptapcreate43@gmail.com">taptapcreate43@gmail.com</a></p>
+              <p style="margin-bottom: 6px;"><strong>Subject Line:</strong> Data Deletion Request - Sketchly</p>
+              <p style="margin-bottom: 0;"><strong>Estimated Response Time:</strong> Within 24-48 hours</p>
+            </div>
+          </section>
+
+        </article>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- =========================================================================
+       Site Footer
+       ========================================================================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border: none; padding-top: 0;">
+        <div>&copy; <span class="current-year">2026</span> Tap Tap Projects. All rights reserved.</div>
+        <div style="display: flex; gap: 20px;">
+          <a href="privacy-policy.html">Privacy Policy</a>
+          <a href="terms.html">Terms</a>
+          <a href="data-deletion.html">Data Deletion</a>
+          <a href="support.html">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
