@@ -3,49 +3,50 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sketchly - AI Color & Sketch App | Turn Photos into Coloring Pages</title>
-  <meta name="description" content="Sketchly turns your real-world photos into magical coloring pages using AI. Enjoy interactive Skia coloring canvas, AI bedtime stories, 3D parallax artwork, and printable PDF coloring books.">
-  <meta name="keywords" content="Sketchly, AI coloring app, photo to sketch, coloring book creator, kids coloring app, digital art, Skia canvas, printable coloring pages">
+  <title>Sketchly: Photo Coloring Book | Turn Photos into Coloring Pages</title>
+  <meta name="description" content="Sketchly: Photo Coloring Book turns your real-world photos into crisp coloring pages with AI. Color with pro brushes & flood fill, play artwork puzzles, create AI stories, view 3D tilt parallax, and export printable PDF coloring books.">
+  <meta name="keywords" content="Sketchly: Photo Coloring Book, Sketchly, photo to sketch, coloring book creator, kids coloring app, digital art, printable coloring pages, iOS coloring app">
   <meta name="author" content="Tap Tap Projects">
-  
+
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Sketchly - AI Color & Sketch App">
-  <meta property="og:description" content="Turn real-world photos into magical coloring pages and AI bedtime stories. Fun for kids, parents, and artists of all ages!">
-  <meta property="og:image" content="assets/home_illustration.jpg">
-  
+  <meta property="og:title" content="Sketchly: Photo Coloring Book">
+  <meta property="og:description" content="Turn real moments into sketches. Color, animate in 3D, play custom jigsaw puzzles, read AI stories, and print coloring books.">
+  <meta property="og:image" content="assets/screenshots/07-photo-conversion.png">
+
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Sketchly - AI Color & Sketch App">
-  <meta name="twitter:description" content="Turn real-world photos into magical coloring pages and AI bedtime stories.">
-  <meta name="twitter:image" content="assets/home_illustration.jpg">
+  <meta name="twitter:title" content="Sketchly: Photo Coloring Book">
+  <meta name="twitter:description" content="Turn real-world photos into crisp coloring pages, illustrated stories, and printable coloring books.">
+  <meta name="twitter:image" content="assets/screenshots/07-photo-conversion.png">
 
   <link rel="icon" type="image/png" href="assets/favicon.png">
-  
+
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  
+
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-  <!-- =========================================================================
-       Navigation Header
-       ========================================================================= -->
+  <!-- Navigation Header -->
   <header class="navbar">
     <div class="container nav-container">
-      <a href="index.html" class="brand">
-        <img src="assets/icon.png" alt="Sketchly Logo" class="brand-icon">
-        <span>Sketchly</span>
+      <a href="index.html" class="brand" aria-label="Sketchly: Photo Coloring Book Home">
+        <img src="assets/icon.png" alt="Sketchly: Photo Coloring Book Icon" class="brand-icon">
+        <span class="brand-text">
+          <span class="brand-name">Sketchly</span>
+          <span class="brand-sub">Photo Coloring Book</span>
+        </span>
       </a>
 
       <ul class="nav-menu" id="navMenu">
         <li><a href="index.html" class="nav-link active">Home</a></li>
+        <li><a href="#screenshots" class="nav-link">Screenshots</a></li>
         <li><a href="#features" class="nav-link">Features</a></li>
-        <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
-        <li><a href="#family-safety" class="nav-link">Kids & Family</a></li>
+        <li><a href="family-safety.html" class="nav-link">Kids &amp; Family</a></li>
         <li><a href="privacy-policy.html" class="nav-link">Privacy Policy</a></li>
         <li><a href="terms.html" class="nav-link">Terms</a></li>
         <li><a href="support.html" class="nav-link">Support</a></li>
@@ -59,272 +60,319 @@
   </header>
 
   <main>
-    <!-- =========================================================================
-         Hero Section
-         ========================================================================= -->
+    <!-- Hero Section -->
     <section class="hero">
       <div class="container">
         <div class="hero-grid">
           <div class="hero-content">
             <div class="badge badge-glow">
-              <span>✨ Powered by AI & Skia Graphics</span>
+              <span>✨ Sketchly: Photo Coloring Book • iOS, iPadOS &amp; Android</span>
             </div>
             <h1 class="hero-title">
-              Turn Real Photos into <span class="gradient-text">Magical Coloring Books</span>
+              Turn Real Photos into <span class="gradient-text">Coloring Magic</span>
             </h1>
             <p class="hero-lead">
-              Snap a picture of your favorite toy, pet, or scenery, and watch Sketchly instantly transform it into crisp, beautiful coloring pages, illustrated storybooks, and 3D parallax artworks!
+              Snap a picture of your favorite toy, pet, room, or drawing, and watch <strong>Sketchly: Photo Coloring Book</strong> transform it into crisp outlines ready to color, animate in 3D, turn into puzzles &amp; stories, and print as keepsake books.
             </p>
 
             <div class="hero-actions" id="download">
-              <a href="https://play.google.com/store/apps/details?id=com.taptap.sketchly" target="_blank" rel="noopener noreferrer" class="btn btn-playstore">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                  <path d="M3.609 1.813C3.34 2.102 3.188 2.562 3.188 3.156V20.844C3.188 21.438 3.34 21.898 3.609 22.187L3.719 22.281L13.563 12.438V12.188L3.719 2.344L3.609 1.813Z" fill="#2196F3"/>
-                  <path d="M16.844 15.719L13.563 12.438V12.188L16.844 8.906L16.969 8.969L20.844 11.188C21.969 11.813 21.969 12.844 20.844 13.469L16.969 15.656L16.844 15.719Z" fill="#FFC107"/>
-                  <path d="M16.969 15.656L13.563 12.25L3.609 22.188C3.969 22.563 4.609 22.625 5.344 22.219L16.969 15.656Z" fill="#F44336"/>
-                  <path d="M16.969 8.969L5.344 2.375C4.609 1.969 3.969 2.031 3.609 2.406L13.563 12.344L16.969 8.969Z" fill="#4CAF50"/>
+              <a href="https://apps.apple.com/app/id6826942797" target="_blank" rel="noopener noreferrer" class="btn btn-store">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.71-1.15 1.86-1.01 2.96 1.08.08 2.16-.52 2.83-1.33Z"/>
                 </svg>
                 <div>
-                  <span class="playstore-sub">Get it on</span>
-                  <span class="playstore-main">Google Play</span>
+                  <span class="store-sub">Download on the</span>
+                  <span class="store-main">App Store</span>
                 </div>
               </a>
 
-              <a href="#features" class="btn btn-outline">
-                <span>Explore Features</span> →
+              <a href="https://play.google.com/store/apps/details?id=com.taptapcreate.aicolorsketch" target="_blank" rel="noopener noreferrer" class="btn btn-store">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M3.609 1.813C3.34 2.102 3.188 2.562 3.188 3.156V20.844C3.188 21.438 3.34 21.898 3.609 22.187L3.719 22.281L13.563 12.438V12.188L3.719 2.344L3.609 1.813Z" fill="#38BDF8"/>
+                  <path d="M16.844 15.719L13.563 12.438V12.188L16.844 8.906L16.969 8.969L20.844 11.188C21.969 11.813 21.969 12.844 20.844 13.469L16.969 15.656L16.844 15.719Z" fill="#FBBF24"/>
+                  <path d="M16.969 15.656L13.563 12.25L3.609 22.188C3.969 22.563 4.609 22.625 5.344 22.219L16.969 15.656Z" fill="#FB7185"/>
+                  <path d="M16.969 8.969L5.344 2.375C4.609 1.969 3.969 2.031 3.609 2.406L13.563 12.344L16.969 8.969Z" fill="#34D399"/>
+                </svg>
+                <div>
+                  <span class="store-sub">Get it on</span>
+                  <span class="store-main">Google Play</span>
+                </div>
+              </a>
+
+              <a href="#screenshots" class="btn btn-outline">
+                <span>See Screenshots</span> →
               </a>
             </div>
 
             <div class="hero-meta">
               <div class="meta-item">
-                <span>⭐</span>
-                <span>Family Friendly & COPPA Ready</span>
+                <span>🎨</span>
+                <span>4 Line-Detail Modes</span>
               </div>
               <div class="meta-item">
                 <span>🛡️</span>
-                <span>Built-in Parental Controls</span>
+                <span>Math-Gated Parent Timer</span>
               </div>
               <div class="meta-item">
                 <span>🖨️</span>
-                <span>Printable PDF Export</span>
+                <span>Printable PDF Books</span>
               </div>
             </div>
           </div>
 
-          <!-- Hero Mockup Display -->
+          <!-- Hero Showcase Visual -->
           <div class="hero-mockup-wrapper">
             <div class="floating-pill pill-1">
-              <span>📸</span> Camera to Sketch in 2s
+              <span>📸</span> Snap Photo → Coloring Outline
             </div>
             <div class="floating-pill pill-2">
-              <span>📖</span> AI Bedtime Stories
+              <span>📖</span> Stories, Puzzles &amp; Books
             </div>
 
-            <div class="hero-mockup">
-              <div class="mockup-inner">
-                <div class="mockup-header-bar">
-                  <span>9:41 AM</span>
-                  <span>Sketchly Canvas</span>
-                  <span>100% 🔋</span>
-                </div>
-                <div class="mockup-img-container">
-                  <img src="assets/home_illustration.jpg" alt="Sketchly Coloring Artwork Preview" class="mockup-img">
-                  <div class="mockup-overlay-badge">
-                    <img src="assets/icon.png" alt="Sketchly App Icon" style="width: 36px; height: 36px; border-radius: 8px;">
-                    <div>
-                      <h5>Sketchly Pro Canvas</h5>
-                      <p>Smart Flood Fill • Texture Brushes</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
+            <div class="hero-showcase-card" data-lightbox-src="assets/screenshots/07-photo-conversion.png" data-lightbox-alt="Sketchly Photo to Coloring Page Preview" style="cursor: pointer;">
+              <img src="assets/screenshots/07-photo-conversion.png" alt="Sketchly: Photo Coloring Book — Turn real photos into coloring pages" class="hero-showcase-img">
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- =========================================================================
-         How It Works Section
-         ========================================================================= -->
+    <!-- App Screenshots Showcase -->
+    <section class="section screenshots-section" id="screenshots">
+      <div class="container">
+        <div class="section-header text-center">
+          <div class="badge">Inside the App</div>
+          <h2>Explore Sketchly: Photo Coloring Book</h2>
+          <p>Tap any screen to inspect the coloring studio, brush library, camera capture, jigsaw puzzles, story pages, and printable coloring books.</p>
+        </div>
+
+        <div class="screenshot-grid">
+          <div class="screenshot-card" data-lightbox-src="assets/screenshots/01-coloring-canvas.png" data-lightbox-alt="Sketchly Coloring Studio Canvas">
+            <img src="assets/screenshots/01-coloring-canvas.png" alt="Coloring Studio Canvas">
+            <div class="screenshot-caption">
+              <h4>Coloring Studio</h4>
+              <p>Tap-to-fill regions, brushes &amp; undo/redo</p>
+            </div>
+          </div>
+
+          <div class="screenshot-card" data-lightbox-src="assets/screenshots/02-photo-to-sketch.png" data-lightbox-alt="Sketchly Camera and Detail Modes">
+            <img src="assets/screenshots/02-photo-to-sketch.png" alt="Camera to Sketch Capture">
+            <div class="screenshot-caption">
+              <h4>Photo to Sketch</h4>
+              <p>Simple, Standard, Detailed &amp; Intricate</p>
+            </div>
+          </div>
+
+          <div class="screenshot-card" data-lightbox-src="assets/screenshots/06-brush-studio.png" data-lightbox-alt="Sketchly Brush Studio">
+            <img src="assets/screenshots/06-brush-studio.png" alt="Brush Studio">
+            <div class="screenshot-caption">
+              <h4>Brush Studio</h4>
+              <p>Studio Pen, Calligraphy, HB Pencil &amp; more</p>
+            </div>
+          </div>
+
+          <div class="screenshot-card" data-lightbox-src="assets/screenshots/03-creations.png" data-lightbox-alt="My Creations Library">
+            <img src="assets/screenshots/03-creations.png" alt="My Creations Gallery">
+            <div class="screenshot-caption">
+              <h4>My Creations</h4>
+              <p>Organize sketches, colored art &amp; books</p>
+            </div>
+          </div>
+
+          <div class="screenshot-card" data-lightbox-src="assets/screenshots/04-puzzle.png" data-lightbox-alt="Artwork Jigsaw Puzzles">
+            <img src="assets/screenshots/04-puzzle.png" alt="Jigsaw Puzzle Play">
+            <div class="screenshot-caption">
+              <h4>Puzzle Play</h4>
+              <p>3×3 to 5×5 puzzles with Memory Peek</p>
+            </div>
+          </div>
+
+          <div class="screenshot-card" data-lightbox-src="assets/screenshots/05-story.png" data-lightbox-alt="Coloring Storypages">
+            <img src="assets/screenshots/05-story.png" alt="Coloring Stories">
+            <div class="screenshot-caption">
+              <h4>Coloring Stories</h4>
+              <p>Read &amp; share tales inspired by your art</p>
+            </div>
+          </div>
+
+          <div class="screenshot-card screenshot-card-tablet" data-lightbox-src="assets/screenshots/08-coloring-books.png" data-lightbox-alt="Printable Coloring Book Creator on iPad">
+            <img src="assets/screenshots/08-coloring-books.png" alt="Coloring Book Creator">
+            <div class="screenshot-caption">
+              <h4>Coloring Book Creator</h4>
+              <p>Pick custom cover themes (Classic, Rainbow, Space, Garden), select pages, and export printable PDFs</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works Section -->
     <section class="section" id="how-it-works">
       <div class="container">
         <div class="section-header text-center">
-          <div class="badge">Simple & Magical</div>
-          <h2>How Sketchly Works in 3 Easy Steps</h2>
-          <p>Inspire endless creativity for young children, students, and digital coloring enthusiasts alike.</p>
+          <div class="badge">Simple &amp; Magical</div>
+          <h2>From Real Moment to Coloring Book in 3 Steps</h2>
+          <p>Designed for kids, parents, classrooms, and anyone who loves relaxing digital or printable coloring.</p>
         </div>
 
         <div class="steps-container">
           <div class="step-box">
             <span class="step-num">01</span>
-            <div class="card-icon" style="background: rgba(99, 102, 241, 0.15); color: #818CF8;">📸</div>
-            <h4>Snap or Pick Any Photo</h4>
-            <p>Point your phone camera at toys, pets, nature, or choose an existing photo from your library.</p>
+            <div class="card-icon">📸</div>
+            <h4>Snap or Import a Photo</h4>
+            <p>Point your camera at pets, toys, flowers, or drawings—or pick a photo directly from your gallery.</p>
           </div>
 
           <div class="step-box">
             <span class="step-num">02</span>
-            <div class="card-icon" style="background: rgba(236, 72, 153, 0.15); color: #F472B6;">✨</div>
-            <h4>AI Edge & Sketch Conversion</h4>
-            <p>Our intelligent vision engine extracts clean line art tailored for toddler, kid, teen, or adult complexity.</p>
+            <div class="card-icon" style="background: var(--secondary-soft); border-color: rgba(236, 72, 153, 0.25);">✨</div>
+            <h4>Choose Your Line Detail</h4>
+            <p>Pick Simple, Standard, Detailed, or Intricate outlines tailored to toddlers, kids, or intricate adult coloring.</p>
           </div>
 
           <div class="step-box">
             <span class="step-num">03</span>
-            <div class="card-icon" style="background: rgba(16, 185, 129, 0.15); color: #34D399;">🎨</div>
-            <h4>Color, Animate & Print</h4>
-            <p>Color with magic fluid fill, view in 3D parallax motion, play custom jigsaw puzzles, or export high-res PDF coloring books.</p>
+            <div class="card-icon" style="background: var(--accent-emerald-soft); border-color: rgba(16, 185, 129, 0.25);">🎨</div>
+            <h4>Color, Play, Read &amp; Print</h4>
+            <p>Paint on the canvas, tilt for 3D &amp; Glitter animations, solve jigsaw puzzles, generate bedtime stories, or print PDF books.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- =========================================================================
-         Core Features Section
-         ========================================================================= -->
+    <!-- Core Features Section -->
     <section class="section" id="features">
       <div class="container">
         <div class="section-header text-center">
-          <div class="badge">Everything You Need</div>
-          <h2>Powerful Features Crafted for Joy & Learning</h2>
-          <p>A complete creative studio designed with child ergonomics, fluid graphics, and cutting-edge mobile AI.</p>
+          <div class="badge">Everything Inside</div>
+          <h2>Crafted for Creativity, Calm &amp; Family Fun</h2>
+          <p>A complete creative studio on iPhone, iPad, and Android—built with offline-first storage and intuitive controls.</p>
         </div>
 
         <div class="feature-grid">
-          <!-- Feature 1 -->
           <div class="feature-card">
             <div class="card-icon">📷</div>
-            <h3>Camera-to-Coloring Page</h3>
-            <p>Turn real-world objects, hand drawings, and family memories into crisp black-and-white coloring sheets within seconds.</p>
+            <h3>4-Level Photo-to-Sketch</h3>
+            <p>Convert everyday photos into clean black-and-white line art across Simple, Standard, Detailed, and Intricate modes.</p>
             <div class="feature-card-footer">
-              <span>Adjustable complexity: Toddler to Adult</span>
+              <span>Camera capture &amp; photo import</span>
             </div>
           </div>
 
-          <!-- Feature 2 -->
           <div class="feature-card">
             <div class="card-icon">🖌️</div>
-            <h3>Ultra-Smooth Skia Canvas</h3>
-            <p>Enjoy zero-latency digital coloring with flood bucket fill, crayon & pencil textures, glitter brushes, undo/redo, and tactile haptic feedback.</p>
+            <h3>Studio Brushes &amp; Flood Fill</h3>
+            <p>Color effortlessly with tap-to-fill buckets, Studio Pen, Technical Pen, Calligraphy, HB Pencil, Watercolour, Markers, stickers &amp; text.</p>
             <div class="feature-card-footer">
-              <span>Hardware accelerated rendering</span>
+              <span>Pinch, zoom, rotate &amp; auto-save</span>
             </div>
           </div>
 
-          <!-- Feature 3 -->
           <div class="feature-card">
             <div class="card-icon">📖</div>
-            <h3>AI Bedtime Story Generator</h3>
-            <p>Bring sketches to life! Sketchly automatically writes custom bedtime stories with moral lessons featuring the user's uploaded subject.</p>
+            <h3>Coloring Storybooks</h3>
+            <p>Turn your sketches and colored drawings into custom illustrated stories with uplifting themes you can read and share together.</p>
             <div class="feature-card-footer">
-              <span>Interactive illustrated storybook</span>
+              <span>AI-assisted storybook reader</span>
             </div>
           </div>
 
-          <!-- Feature 4 -->
           <div class="feature-card">
             <div class="card-icon">🌀</div>
-            <h3>3D Parallax Motion View</h3>
-            <p>Tilt your phone to experience your colored artwork with dynamic gyroscope depth layers that pop out of the screen.</p>
+            <h3>3D Tilt, Foil &amp; GIF Animations</h3>
+            <p>Bring finished artwork to life with Classic 3D tilt parallax, Holo Foil, Glitter effects, and exportable animated GIFs.</p>
             <div class="feature-card-footer">
-              <span>Gyroscope & motion sensor physics</span>
+              <span>Motion sensor depth &amp; sparkle</span>
             </div>
           </div>
 
-          <!-- Feature 5 -->
           <div class="feature-card">
             <div class="card-icon">🧩</div>
-            <h3>Jigsaw Puzzle Mini-Games</h3>
-            <p>Transform your finished paintings into interactive jigsaw puzzles with customizable grid sizes for puzzle fans of all ages.</p>
+            <h3>Custom Artwork Puzzles</h3>
+            <p>Play interactive 3×3, 4×4, and 5×5 jigsaw puzzles generated from your own drawings, complete with Memory Peek &amp; best-time records.</p>
             <div class="feature-card-footer">
-              <span>Dynamic piece generation</span>
+              <span>Color Reveal &amp; Shattered Glass modes</span>
             </div>
           </div>
 
-          <!-- Feature 6 -->
           <div class="feature-card">
-            <div class="card-icon">🖨️</div>
-            <h3>Printable PDF Book Creator</h3>
-            <p>Export multiple sketches into standard A4 / US Letter printable PDF coloring books to print at home for traditional pencil and crayon fun.</p>
+            <div class="card-icon">📚</div>
+            <h3>Printable PDF Coloring Books</h3>
+            <p>Bundle selected creations into named coloring books with Classic, Rainbow, Space, or Garden cover themes ready to print or share.</p>
             <div class="feature-card-footer">
-              <span>High resolution vector & raster export</span>
+              <span>Multi-page PDF export</span>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- =========================================================================
-         Kids & Family Safety Highlight
-         ========================================================================= -->
+    <!-- Kids & Family Safety Highlight -->
     <section class="section" id="family-safety">
       <div class="container">
         <div class="family-highlight-card">
           <div>
-            <div class="badge" style="background: rgba(16, 185, 129, 0.15); color: #34D399; border-color: rgba(16, 185, 129, 0.3);">
-              🛡️ Google Play Families Policy Compliant
+            <div class="badge badge-green">
+              🛡️ Family-Friendly &amp; COPPA Conscious
             </div>
-            <h2 style="margin-top: 16px; margin-bottom: 14px;">Designed with Kids & Parents at Heart</h2>
+            <h2 style="margin-top: 16px; margin-bottom: 14px;">Built with Kids &amp; Parents in Mind</h2>
             <p>
-              We believe creativity should be safe, healthy, and stress-free. Sketchly is engineered to protect young minds and respect family privacy.
+              <strong>Sketchly: Photo Coloring Book</strong> keeps creative play calm, safe, and private—with no required social logins, no public feeds, and local storage for your child's art.
             </p>
 
             <ul class="family-list">
               <li>
                 <span class="check">✓</span>
-                <span><strong>Built-in Parental Screen Timer:</strong> Set session limits (15 min, 30 min, 1 hr) so screen time stays balanced.</span>
+                <span><strong>Math-Gated Usage Time Limit:</strong> Set session timers in Settings; when time is up, a break overlay requires solving a quick math challenge to continue.</span>
               </li>
               <li>
                 <span class="check">✓</span>
-                <span><strong>Playful Kids Theme:</strong> Large buttons, easy touch targets, and high contrast for developing motor skills.</span>
+                <span><strong>Playful Light, Dark &amp; Kids Themes:</strong> Switch themes anytime, including a high-contrast playful Kids palette.</span>
               </li>
               <li>
                 <span class="check">✓</span>
-                <span><strong>Zero Creepy Tracking:</strong> No behavioral profiling, no public chat rooms, and no unsolicited data selling.</span>
+                <span><strong>No Accounts or Social Chat Required:</strong> Credits sync with an anonymous 8-character Recovery Code—never emails, passwords, or social profiles.</span>
               </li>
               <li>
                 <span class="check">✓</span>
-                <span><strong>Offline-First Art Storage:</strong> Artwork remains on the device, safe from unauthorized online leaks.</span>
+                <span><strong>Offline-First Artwork Storage:</strong> Sketches, drafts, colored pages, and books remain safely stored on your own device.</span>
               </li>
             </ul>
 
             <div style="margin-top: 24px;">
-              <a href="family-safety.html" class="btn btn-outline" style="border-color: rgba(16, 185, 129, 0.4);">
-                Read Our Family Safety Commitment →
+              <a href="family-safety.html" class="btn btn-outline">
+                Read Kids &amp; Family Safety →
               </a>
             </div>
           </div>
 
           <div style="text-align: center;">
-            <img src="assets/android-icon-foreground.png" alt="Sketchly Kid Friendly Mascot" style="max-width: 280px; margin: 0 auto; filter: drop-shadow(0 15px 30px rgba(0,0,0,0.5));">
-            <p style="margin-top: 14px; font-size: 0.9rem; color: #A7F3D0;">
-              Certified Child-Safe Interface • No Hidden Subscriptions Without Parent Approval
+            <img src="assets/icon.png" alt="Sketchly: Photo Coloring Book App Icon" style="max-width: 240px; margin: 0 auto; border-radius: 52px; box-shadow: var(--shadow-lg);">
+            <p style="margin-top: 16px; font-size: 0.9rem; font-weight: 700; color: var(--text-heading);">
+              No Ads • Parent-Approved Store Billing • Local Art Vault
             </p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- =========================================================================
-         Frequently Asked Questions (FAQ)
-         ========================================================================= -->
+    <!-- FAQ -->
     <section class="section" id="faq">
       <div class="container">
         <div class="section-header text-center">
           <div class="badge">Got Questions?</div>
           <h2>Frequently Asked Questions</h2>
-          <p>Everything you need to know about Sketchly, privacy, and technical features.</p>
+          <p>Quick answers about Sketchly: Photo Coloring Book, privacy, credits, and printing.</p>
         </div>
 
         <div class="faq-list">
           <div class="faq-item">
             <button class="faq-question">
-              <span>What permissions does Sketchly require and why?</span>
+              <span>What permissions does Sketchly: Photo Coloring Book request?</span>
               <span class="faq-chevron">▼</span>
             </button>
             <div class="faq-answer">
-              <p>Sketchly only requests <strong>Camera access</strong> so you can snap real-world photos to turn into coloring sketches, and <strong>Storage/Media Library access</strong> if you choose to save your completed drawings or export PDF coloring sheets to your phone. We never access your camera without your explicit trigger.</p>
+              <p>Sketchly requests <strong>Camera</strong> permission when you snap objects to convert into outlines, <strong>Photo Library</strong> permission only when you import photos or save finished artwork/GIFs to your gallery, and <strong>Motion</strong> access on iOS for 3D tilt parallax effects.</p>
             </div>
           </div>
 
@@ -334,27 +382,27 @@
               <span class="faq-chevron">▼</span>
             </button>
             <div class="faq-answer">
-              <p>No! Sketchly is an offline-first app. Your original photos and colored sketches are saved locally inside your device's sandboxed storage. Photo-to-sketch AI conversion processes images securely via encrypted HTTPS and does not store or share your personal photos with third parties.</p>
+              <p>No. Your sketches, colored pages, drafts, and books are stored locally in your device's sandboxed storage. Photos sent for AI sketch or story generation travel over encrypted HTTPS solely for immediate processing.</p>
             </div>
           </div>
 
           <div class="faq-item">
             <button class="faq-question">
-              <span>Can I print the coloring pages on regular paper?</span>
+              <span>How do subscriptions, credit packs, and the 8-character Recovery Code work?</span>
               <span class="faq-chevron">▼</span>
             </button>
             <div class="faq-answer">
-              <p>Yes! Sketchly includes a built-in Printable PDF Book Creator. You can generate clean, high-resolution PDF coloring books formatted for standard home printers (A4 / US Letter size) and print them for physical pencil, crayon, or watercolor fun.</p>
+              <p>Sketchly includes optional <strong>Pro</strong> and <strong>Pro+</strong> monthly plans plus one-time credit packs billed securely through the Apple App Store or Google Play (via RevenueCat). Your device receives an anonymous <strong>8-character Recovery Code</strong> in Settings so you can restore credits without creating a personal account.</p>
             </div>
           </div>
 
           <div class="faq-item">
             <button class="faq-question">
-              <span>How do parental controls and screen-time timers work?</span>
+              <span>Can I print my coloring pages at home?</span>
               <span class="faq-chevron">▼</span>
             </button>
             <div class="faq-answer">
-              <p>In the app Settings, parents can activate the "Usage Time Limit" and choose from 15 min, 30 min, 45 min, 1 hr, or 2 hr session caps. When time is up, a friendly break prompt appears, preventing excessive screen time.</p>
+              <p>Yes. Open the <strong>Books</strong> tab, choose a cover theme, pick your sketches, name your coloring book, and export a printable PDF file ready for home printing or sharing.</p>
             </div>
           </div>
 
@@ -364,47 +412,59 @@
               <span class="faq-chevron">▼</span>
             </button>
             <div class="faq-answer">
-              <p>You have complete control! Go to <strong>Settings &gt; Advanced &gt; Clear All Data</strong> inside the app to immediately erase all saved sketches and preferences. You can also view our dedicated <a href="data-deletion.html">Data Deletion Request Page</a>.</p>
+              <p>Open <strong>Settings &gt; Clear All Data</strong> inside Sketchly to erase all local sketches and drafts immediately, or visit our <a href="data-deletion.html">Data Deletion Request Page</a> to remove server-side logs or recovery records.</p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- =========================================================================
-         Call to Action Banner
-         ========================================================================= -->
+    <!-- Call to Action -->
     <section class="section">
       <div class="container">
         <div class="cta-strip">
-          <h2 style="font-size: 2.4rem; margin-bottom: 14px;">Ready to Unleash Your Imagination?</h2>
-          <p style="max-width: 600px; margin: 0 auto 30px; font-size: 1.1rem;">
-            Download Sketchly today on Google Play and start turning your everyday world into coloring adventures.
+          <h2 style="font-size: 2.2rem; margin-bottom: 12px;">Ready to Turn Photos into Coloring Adventures?</h2>
+          <p style="max-width: 620px; margin: 0 auto 28px; font-size: 1.06rem;">
+            Create, color, animate, solve puzzles, and print keepsake coloring books with <strong>Sketchly: Photo Coloring Book</strong>.
           </p>
-          <a href="https://play.google.com/store/apps/details?id=com.taptap.sketchly" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="padding: 14px 28px; font-size: 1.05rem;">
-            <span>🚀 Download Sketchly for Android</span>
-          </a>
+          <div style="display: flex; justify-content: center; gap: 14px; flex-wrap: wrap;">
+            <a href="https://apps.apple.com/app/id6826942797" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="padding: 13px 26px;">
+              <span>🍎 App Store (iPhone &amp; iPad)</span>
+            </a>
+            <a href="https://play.google.com/store/apps/details?id=com.taptapcreate.aicolorsketch" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="padding: 13px 26px;">
+              <span>🤖 Google Play (Android)</span>
+            </a>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- =========================================================================
-       Site Footer
-       ========================================================================= -->
+  <!-- Lightbox Modal -->
+  <div class="lightbox-modal" id="screenshotLightbox" role="dialog" aria-modal="true" aria-label="Screenshot Preview">
+    <div class="lightbox-inner">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Close Preview">✕</button>
+      <img id="lightboxImg" src="" alt="Sketchly Screenshot Preview">
+    </div>
+  </div>
+
+  <!-- Site Footer -->
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
         <div class="footer-col">
           <div class="brand" style="margin-bottom: 14px;">
-            <img src="assets/icon.png" alt="Sketchly Logo" class="brand-icon">
-            <span>Sketchly</span>
+            <img src="assets/icon.png" alt="Sketchly: Photo Coloring Book Icon" class="brand-icon">
+            <span class="brand-text">
+              <span class="brand-name">Sketchly</span>
+              <span class="brand-sub">Photo Coloring Book</span>
+            </span>
           </div>
-          <p style="font-size: 0.9rem; line-height: 1.6; max-width: 300px;">
-            AI-powered photo-to-sketch coloring app, storybook reader, and digital canvas for artists of all ages.
+          <p style="font-size: 0.9rem; line-height: 1.6; max-width: 320px;">
+            Photo-to-sketch coloring studio, brush canvas, story creator, jigsaw puzzles, and printable PDF coloring books.
           </p>
-          <div style="margin-top: 16px; font-size: 0.85rem; color: var(--text-dim);">
-            Package: <code>com.taptap.sketchly</code><br>
+          <div style="margin-top: 14px; font-size: 0.84rem; color: var(--text-dim);">
+            Bundle / Package ID: <code>com.taptapcreate.aicolorsketch</code><br>
             Version: 1.0.0
           </div>
         </div>
@@ -412,33 +472,34 @@
         <div class="footer-col">
           <h5>Product</h5>
           <ul class="footer-links">
-            <li><a href="index.html#features">Features</a></li>
-            <li><a href="index.html#how-it-works">How It Works</a></li>
-            <li><a href="index.html#faq">FAQ</a></li>
-            <li><a href="family-safety.html">Kids & Family Safety</a></li>
+            <li><a href="#screenshots">Screenshots</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#how-it-works">How It Works</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="family-safety.html">Kids &amp; Family Safety</a></li>
           </ul>
         </div>
 
         <div class="footer-col">
-          <h5>Legal & Compliance</h5>
+          <h5>Legal &amp; Compliance</h5>
           <ul class="footer-links">
             <li><a href="privacy-policy.html">Privacy Policy</a></li>
             <li><a href="terms.html">Terms and Conditions</a></li>
             <li><a href="data-deletion.html">Data Deletion Request</a></li>
-            <li><a href="family-safety.html">COPPA Policy</a></li>
+            <li><a href="family-safety.html">COPPA &amp; Child Safety</a></li>
           </ul>
         </div>
 
         <div class="footer-col">
           <h5>Developer Contact</h5>
           <p style="font-size: 0.9rem; margin-bottom: 10px;">
-            Developed by <strong>Tap Tap Projects</strong>
+            Published by <strong>Tap Tap Projects</strong>
           </p>
           <p style="font-size: 0.85rem; color: var(--text-dim);">
             Support: <a href="mailto:taptapcreate43@gmail.com">taptapcreate43@gmail.com</a>
           </p>
           <div style="margin-top: 14px;">
-            <a href="support.html" class="btn btn-outline" style="font-size: 0.85rem; padding: 6px 14px;">
+            <a href="support.html" class="btn btn-outline" style="font-size: 0.85rem; padding: 7px 14px;">
               Contact Support
             </a>
           </div>
@@ -452,8 +513,8 @@
         <div style="display: flex; gap: 20px;">
           <a href="privacy-policy.html">Privacy</a>
           <a href="terms.html">Terms</a>
-          <a href="data-deletion.html">Data Safety</a>
-          <a href="support.html">Help</a>
+          <a href="data-deletion.html">Data Deletion</a>
+          <a href="support.html">Support</a>
         </div>
       </div>
     </div>

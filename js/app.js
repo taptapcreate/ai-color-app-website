@@ -1,6 +1,6 @@
 /**
- * Sketchly App Website Logic
- * Package: com.taptap.sketchly
+ * Sketchly: Photo Coloring Book — Website Logic
+ * Bundle / Package ID: com.taptapcreate.aicolorsketch
  * Support: taptapcreate43@gmail.com
  */
 
@@ -13,10 +13,9 @@ document.addEventListener('DOMContentLoaded', () => {
     mobileToggle.addEventListener('click', () => {
       const isOpen = navMenu.classList.toggle('open');
       mobileToggle.innerHTML = isOpen ? '✕' : '☰';
-      mobileToggle.setAttribute('aria-expanded', isOpen);
+      mobileToggle.setAttribute('aria-expanded', String(isOpen));
     });
 
-    // Close menu when clicking outside or on a link
     document.addEventListener('click', (e) => {
       if (!navMenu.contains(e.target) && !mobileToggle.contains(e.target) && navMenu.classList.contains('open')) {
         navMenu.classList.remove('open');
@@ -24,7 +23,7 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
 
-    navMenu.querySelectorAll('a').forEach(link => {
+    navMenu.querySelectorAll('a').forEach((link) => {
       link.addEventListener('click', () => {
         navMenu.classList.remove('open');
         mobileToggle.innerHTML = '☰';
@@ -34,7 +33,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // 2. FAQ Accordion Toggle
   const faqItems = document.querySelectorAll('.faq-item');
-  faqItems.forEach(item => {
+  faqItems.forEach((item) => {
     const questionBtn = item.querySelector('.faq-question');
     const answer = item.querySelector('.faq-answer');
 
@@ -42,8 +41,7 @@ document.addEventListener('DOMContentLoaded', () => {
       questionBtn.addEventListener('click', () => {
         const isActive = item.classList.contains('active');
 
-        // Close other items
-        faqItems.forEach(otherItem => {
+        faqItems.forEach((otherItem) => {
           if (otherItem !== item) {
             otherItem.classList.remove('active');
             const otherAnswer = otherItem.querySelector('.faq-answer');
@@ -51,7 +49,6 @@ document.addEventListener('DOMContentLoaded', () => {
           }
         });
 
-        // Toggle current item
         if (isActive) {
           item.classList.remove('active');
           answer.style.maxHeight = null;
@@ -63,65 +60,95 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 
-  // 3. Table of Contents Active Link Highlight for Legal Pages
+  // 3. Screenshot Lightbox Preview
+  const lightbox = document.getElementById('screenshotLightbox');
+  const lightboxImg = document.getElementById('lightboxImg');
+  const lightboxClose = document.getElementById('lightboxClose');
+  const cards = document.querySelectorAll('[data-lightbox-src]');
+
+  if (lightbox && lightboxImg) {
+    cards.forEach((card) => {
+      card.addEventListener('click', () => {
+        const src = card.getAttribute('data-lightbox-src');
+        const alt = card.getAttribute('data-lightbox-alt') || 'Sketchly Screenshot';
+        if (src) {
+          lightboxImg.src = src;
+          lightboxImg.alt = alt;
+          lightbox.classList.add('open');
+        }
+      });
+    });
+
+    const closeLightbox = () => lightbox.classList.remove('open');
+    if (lightboxClose) lightboxClose.addEventListener('click', closeLightbox);
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) closeLightbox();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && lightbox.classList.contains('open')) closeLightbox();
+    });
+  }
+
+  // 4. Table of Contents Active Link Highlight
   const tocLinks = document.querySelectorAll('.toc-link');
   const sections = document.querySelectorAll('.policy-content section');
 
   if (tocLinks.length > 0 && sections.length > 0) {
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          const id = entry.target.getAttribute('id');
-          tocLinks.forEach(link => {
-            if (link.getAttribute('href') === `#${id}`) {
-              link.classList.add('active');
-            } else {
-              link.classList.remove('active');
-            }
-          });
-        }
-      });
-    }, {
-      rootMargin: '-20% 0px -70% 0px',
-      threshold: 0
-    });
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            const id = entry.target.getAttribute('id');
+            tocLinks.forEach((link) => {
+              link.classList.toggle('active', link.getAttribute('href') === `#${id}`);
+            });
+          }
+        });
+      },
+      { rootMargin: '-20% 0px -70% 0px', threshold: 0 }
+    );
 
-    sections.forEach(section => observer.observe(section));
+    sections.forEach((section) => observer.observe(section));
   }
 
-  // 4. Copy Email to Clipboard helper
-  window.copyEmail = function(emailStr, btnId) {
-    navigator.clipboard.writeText(emailStr).then(() => {
-      const btn = document.getElementById(btnId);
-      if (btn) {
-        const originalText = btn.innerHTML;
-        btn.innerHTML = '✓ Copied to Clipboard!';
-        btn.style.borderColor = 'var(--accent-emerald)';
-        setTimeout(() => {
-          btn.innerHTML = originalText;
-          btn.style.borderColor = '';
-        }, 2500);
-      }
-    }).catch(err => {
-      window.location.href = `mailto:${emailStr}`;
-    });
+  // 5. Copy Email Helper
+  window.copyEmail = function (emailStr, btnId) {
+    navigator.clipboard
+      .writeText(emailStr)
+      .then(() => {
+        const btn = document.getElementById(btnId);
+        if (btn) {
+          const originalText = btn.innerHTML;
+          btn.innerHTML = '✓ Copied!';
+          btn.style.borderColor = 'var(--accent-emerald)';
+          setTimeout(() => {
+            btn.innerHTML = originalText;
+            btn.style.borderColor = '';
+          }, 2500);
+        }
+      })
+      .catch(() => {
+        window.location.href = `mailto:${emailStr}`;
+      });
   };
 
-  // 5. Deletion Request Form Handler
+  // 6. Data Deletion Request Form Handler
   const deletionForm = document.getElementById('deletionForm');
   if (deletionForm) {
     deletionForm.addEventListener('submit', (e) => {
       e.preventDefault();
       const userEmail = document.getElementById('delEmail').value.trim();
+      const recoveryCode = document.getElementById('delRecoveryCode')?.value.trim() || 'Not provided';
       const deviceId = document.getElementById('delDeviceId')?.value.trim() || 'Not specified';
-      const reason = document.getElementById('delReason')?.value.trim() || 'General user request';
+      const reason = document.getElementById('delReason')?.value.trim() || 'General deletion request';
 
-      const subject = encodeURIComponent(`Data & Account Deletion Request - Sketchly (${userEmail})`);
+      const subject = encodeURIComponent(
+        `Data Deletion Request - Sketchly: Photo Coloring Book (${userEmail})`
+      );
       const body = encodeURIComponent(
-        `Dear Sketchly Privacy Team,\n\nI am requesting the permanent deletion of any data associated with my use of the Sketchly App.\n\nUser Details:\n- Email Address: ${userEmail}\n- Device / User Identifier: ${deviceId}\n- Reason / Notes: ${reason}\n\nI understand that local artwork stored on my phone can be cleared directly inside the app under Settings > Clear All Data. Please purge any server logs, crash reports, or related metadata from your systems.\n\nThank you,\n${userEmail}`
+        `Dear Sketchly Privacy Team,\n\nI am requesting the permanent deletion of server-side data associated with my use of Sketchly: Photo Coloring Book (com.taptapcreate.aicolorsketch).\n\nDetails:\n- Email Address: ${userEmail}\n- 8-Character Recovery Code: ${recoveryCode}\n- Device Model / OS: ${deviceId}\n- Notes: ${reason}\n\nPlease purge any credit-sync record, crash logs, or support correspondence associated with this identifier.\n\nThank you,\n${userEmail}`
       );
 
-      // Trigger mailto
       window.location.href = `mailto:taptapcreate43@gmail.com?subject=${subject}&body=${body}`;
 
       const feedback = document.getElementById('deletionFeedback');
@@ -132,10 +159,9 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // 6. Year in Footer Auto-update
-  const yearSpans = document.querySelectorAll('.current-year');
-  const currentYear = new Date().getFullYear();
-  yearSpans.forEach(span => {
+  // 7. Auto-update Footer Year
+  const currentYear = String(new Date().getFullYear());
+  document.querySelectorAll('.current-year').forEach((span) => {
     span.textContent = currentYear;
   });
 });
